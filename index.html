@@ -1,0 +1,363 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.1">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="vi"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;💌 Lời Mời Đặc Biệt: Sinh Nhật Sun!&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Pacifico&amp;family=Quicksand:wght@400;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Base Styling &amp; Background */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Quicksand', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/* Hoành tráng: Gradient nền động */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-size: 400% 400%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: gradientBG 15s ease infinite;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes gradientBG {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { background-position: 0% 50%; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>50% { background-position: 100% 50%; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { background-position: 0% 50%; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Sparkle/Confetti Effect Container (for visual flair) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sparkle-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed; /* Thay đổi thành fixed để lấp đầy màn hình */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sparkle {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: rgba(255, 255, 255, 0.9);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 5px #fff, 0 0 10px #ffeb3b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: sparkle-fall 4s linear forwards infinite;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes sparkle-fall {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { transform: translateY(-10vh) scale(0); opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>20% { opacity: 1; transform: translateY(0) scale(1); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>80% { opacity: 1; transform: translateY(80vh) scale(0.5); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { transform: translateY(110vh) scale(0); opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Invitation Card */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.invitation-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: rgba(255, 255, 255, 0.98);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 700px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 90%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: scale(0.9);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: popIn 1s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; /* Bất ngờ: Hiệu ứng Pop-in */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 10;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 6px solid #e73c7e; /* Đường viền nổi bật */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes popIn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to { opacity: 1; transform: scale(1); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Titles and Headings */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Pacifico', cursive;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #e91e63;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 3.8em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-shadow: 3px 3px 0 #ffe66d, -1px -1px 0 #23a6d5; /* Hiệu ứng chữ nổi bật */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>h2 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Quicksand', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #ff9800;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.6em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Sun's Photo/Visual */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sun-photo {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 180px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 180px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>object-fit: cover;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 8px solid #ffeb3b; /* Vàng rực rỡ */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 20px auto 30px auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sun-photo:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: rotate(10deg) scale(1.1); /* Hiệu ứng hover bất ngờ */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Message */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.message p {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.15em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #555;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 15px 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.highlight {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #e73c7e;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Event Details */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.event-details {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #fce4ec; /* Hồng pastel */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.event-details p {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 12px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #4a148c; /* Tím đậm */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.event-details span {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #d81b60;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Countdown */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.countdown {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2.5em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 900;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #2196f3;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: flash 1s infinite alternate;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes flash {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { color: #2196f3; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { color: #ffeb3b; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Call to Action (RSVP) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.rsvp-button {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #4caf50;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 35px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.3em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.rsvp-button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #388e3c;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: scale(1.05) translateY(-5px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Music Controls */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.music-controls {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 10;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.music-controls button {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f44336;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: background-color 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.music-controls button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #d32f2f;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Responsive Design */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 600px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.invitation-card {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>padding: 30px 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>font-size: 2.5em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.countdown {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>font-size: 1.8em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.rsvp-button {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>padding: 12px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>font-size: 1.1em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sparkle-container" id="sparkle-container"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="invitation-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Tiệc Sinh Nhật Cực Kỳ Đặc Biệt!&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Một Cuộc Phiêu Lưu Bất Ngờ đang chờ đón Sun và Bạn!&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;img src="https://via.placeholder.com/180/FFD700/FFFFFF?text=Sun"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">             </span>alt="Ảnh của Sun"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">             </span>class="sun-photo"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">             </span>id="sunPhoto"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="message"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Xin chào &lt;span class="highlight"&gt;người bạn thân nhất&lt;/span&gt;,&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Bạn đã chính thức được triệu tập đến sự kiện **bùng nổ nhất** trong năm! Hãy cùng chúng mình tạo nên một ngày sinh nhật thật &lt;span class="highlight"&gt;đáng nhớ và đầy bất ngờ&lt;/span&gt; cho &lt;span class="highlight"&gt;Sun&lt;/span&gt;!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Chúng mình không thể tưởng tượng buổi tiệc này thiếu vắng bạn. &lt;span class="highlight"&gt;Đây là bí mật!&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="event-details"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;🎉 &lt;span class="highlight"&gt;Khi nào:&lt;/span&gt; &lt;span id="eventDate"&gt;Thứ Bảy, ngày 10 tháng 12 năm 2025&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;⏰ &lt;span class="highlight"&gt;Thời gian:&lt;/span&gt; &lt;span id="eventTime"&gt;19:00 - 23:00&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;📍 &lt;span class="highlight"&gt;Địa điểm:&lt;/span&gt; &lt;span id="eventLocation"&gt;Căn Hộ Sân Thượng "Ngôi Sao", 456 Đại Lộ Ánh Sáng&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;🗺️ &lt;span class="highlight"&gt;Xem bản đồ:&lt;/span&gt; &lt;a href="https://maps.app.goo.gl/example" target="_blank" style="color: #2196f3; text-decoration: none; font-weight: normal;"&gt;Nhấp vào đây&lt;/a&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="countdown" id="countdown"&gt;Đang tải bộ đếm ngược...&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="https://forms.gle/example_your_RSVP_link" target="_blank" class="rsvp-button"&gt;Xác nhận tham gia (RSVP) ngay!&lt;/a&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p style="color: #6a1b9a; font-weight: bold; margin-top: 30px;"&gt;Hẹn gặp lại bạn trong sự kiện bất ngờ này!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="music-controls"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;audio id="backgroundMusic" loop autoplay&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;source src="https://www.bensound.com/bensound-music/bensound-happyrock.mp3" type="audio/mpeg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Trình duyệt của bạn không hỗ trợ phát nhạc.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/audio&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="toggleMusicButton"&gt;Tắt Nhạc Nền&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- ⚙️ VUI LÒNG CHỈNH SỬA CÁC BIẾN SAU ⚙️ ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const eventDateString = "Dec 10, 2025 19:00:00"; // Ngày giờ sinh nhật: Thg Ngày, Năm HH:MM:SS</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const sunsPhotoUrl = "https://via.placeholder.com/180/FFD700/FFFFFF?text=Sun"; // URL ảnh Sun</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const googleMapsLink = "https://maps.app.goo.gl/example"; // Link Google Maps</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const rsvpFormLink = "https://forms.gle/example_your_RSVP_link"; // Link Form RSVP</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Cập nhật HTML với các biến tùy chỉnh ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('sunPhoto').src = sunsPhotoUrl;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelector('.event-details a').href = googleMapsLink;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelector('.rsvp-button').href = rsvpFormLink;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Bộ đếm ngược (Countdown Timer) ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const countdownElement = document.getElementById('countdown');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const eventDateTime = new Date(eventDateString).getTime();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const updateCountdown = setInterval(function() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const now = new Date().getTime();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const distance = eventDateTime - now;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const days = Math.floor(distance / (1000 * 60 * 60 * 24));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const seconds = Math.floor((distance % (1000 * 60)) / 1000);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (distance &lt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>clearInterval(updateCountdown);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>countdownElement.innerHTML = "🎉 TIỆC ĐANG DIỄN RA! CHÚC MỪNG SINH NHẬT SUN! 🎉";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>countdownElement.innerHTML = `Chỉ còn: ${days} Ngày ${hours} Giờ ${minutes} Phút ${seconds} Giây!`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, 1000);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Bật/Tắt Nhạc ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const backgroundMusic = document.getElementById('backgroundMusic');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const toggleMusicButton = document.getElementById('toggleMusicButton');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let isPlaying = true;<span class="Apple-converted-space"> </span></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Thử phát nhạc ngay khi trang tải xong (một số trình duyệt chặn autoplay)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>backgroundMusic.play().catch(error =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>console.log("Autoplay blocked. User needs interaction.");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>isPlaying = false;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>toggleMusicButton.textContent = "Bật Nhạc Nền";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>toggleMusicButton.addEventListener('click', function() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (isPlaying) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>backgroundMusic.pause();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>toggleMusicButton.textContent = "Bật Nhạc Nền";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>backgroundMusic.play();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>toggleMusicButton.textContent = "Tắt Nhạc Nền";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>isPlaying = !isPlaying;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Hiệu ứng Lấp lánh (Sparkle Effect) ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const sparkleContainer = document.getElementById('sparkle-container');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function createSparkle() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const sparkle = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>sparkle.classList.add('sparkle');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>sparkle.style.width = Math.random() * 6 + 3 + 'px';<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>sparkle.style.height = sparkle.style.width;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>sparkle.style.left = Math.random() * 100 + 'vw';<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>sparkle.style.animationDelay = Math.random() * 4 + 's';<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>sparkle.style.animationDuration = Math.random() * 2 + 4 + 's';<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>sparkleContainer.appendChild(sparkle);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Xóa phần tử sparkle sau khi hoàn tất animation</p>
+<p class="p1"><span class="Apple-converted-space">            </span>sparkle.addEventListener('animationend', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>sparkle.remove();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Tạo hiệu ứng lấp lánh liên tục</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setInterval(createSparkle, 150);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>for (let i = 0; i &lt; 60; i++) {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>createSparkle();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
